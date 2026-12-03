@@ -1,5 +1,9 @@
 # Teleprompter
 
+> **🎙️ This project has a successor: [Teleprompter: Voice Scroll](https://teleprompter-voice-scroll.com/)**  
+> A teleprompter that follows your voice, now as a desktop app. Visit **[teleprompter-voice-scroll.com](https://teleprompter-voice-scroll.com/)**.  
+> This repository is the original browser prototype and is no longer maintained.
+
 A voice-driven teleprompter that highlights text in real time using on-device speech recognition via Whisper AI.
 ![Teleprompter screenshot](public/screenshot.png)
 ---
